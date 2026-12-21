@@ -15,7 +15,7 @@
     href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap"
     rel="stylesheet"
   />
-  <link rel="stylesheet" href="/portfolio.css?v=3" />
+  <link rel="stylesheet" href="/portfolio.css?v=4" />
   <script>
     (function () {
       try {
@@ -159,27 +159,32 @@
       <h2 id="projects-heading" data-i18n="projectsHeading">Selected Projects</h2>
 
       <div class="featured-grid">
-        <a href="https://viajantes.gustavoeso.com.br" target="_blank" rel="noopener noreferrer" class="project-card">
+        <article class="project-card">
           <div class="card-top">
-            <span class="mono">TypeScript &middot; Full-Stack</span>
-            <span class="arrow">&nearr;</span>
+            <span class="mono" data-i18n="viajantesMeta">TypeScript &middot; Web App</span>
           </div>
           <h3>Viajantes</h3>
           <p data-i18n="projViajantes">
-            Collaborative multi-destination travel planner with day-by-day itineraries, flights, hotels, expense splitting, and permission layers.
+            Personal and collaborative multi-destination travel manager for organizing day-by-day itineraries, flights, hotels, expense splitting, and shared trip permissions.
           </p>
-        </a>
+          <div class="card-links">
+            <a href="https://viajantes.gustavoeso.com.br" target="_blank" rel="noopener noreferrer">viajantes.gustavoeso.com.br &nearr;</a>
+          </div>
+        </article>
 
-        <a href="https://addons.mozilla.org/en-US/firefox/addon/privacyguardiangustavoeso/" target="_blank" rel="noopener noreferrer" class="project-card">
+        <article class="project-card">
           <div class="card-top">
             <span class="mono">JavaScript &middot; Firefox Add-on</span>
-            <span class="arrow">&nearr;</span>
           </div>
           <h3>PrivacyGuardian</h3>
           <p data-i18n="projPrivacy">
             Published browser extension that inspects third-party connections, cookies, local storage, and fingerprinting attempts in real time.
           </p>
-        </a>
+          <div class="card-links">
+            <a href="https://addons.mozilla.org/en-US/firefox/addon/privacyguardiangustavoeso/" target="_blank" rel="noopener noreferrer" data-i18n="linkFirefoxAddon">Firefox Add-ons &nearr;</a>
+            <a href="https://github.com/gustavoeso/Roteiro3_techacker" target="_blank" rel="noopener noreferrer">GitHub &nearr;</a>
+          </div>
+        </article>
       </div>
 
       <ul class="project-list">
@@ -190,7 +195,7 @@
                 <span>Phishing URL Predictive Model</span>
                 <span class="arrow">&nearr;</span>
               </div>
-              <p data-i18n="projPhishing">Machine learning pipeline trained on Databricks clusters to identify potentially malicious phishing URLs and emails.</p>
+              <p data-i18n="projPhishing">Machine learning pipeline built to identify potentially malicious phishing URLs and emails.</p>
             </div>
             <span class="tag mono">Python / ML</span>
           </a>
@@ -239,7 +244,7 @@
       <dl class="stack-grid">
         <div class="stack-row">
           <dt class="mono" data-i18n="stackDataLabel">Data &amp; Risk</dt>
-          <dd data-i18n="stackDataVal">Python, SQL, Databricks, Fraud &amp; Churn Modeling</dd>
+          <dd data-i18n="stackDataVal">Python, SQL, Fraud &amp; Churn Modeling, Risk Analytics</dd>
         </div>
         <div class="stack-row">
           <dt class="mono" data-i18n="stackEngLabel">Engineering</dt>
@@ -286,6 +291,6 @@
     </footer>
   </main>
 
-  <script src="/portfolio.js?v=3" defer></script>
+  <script src="/portfolio.js?v=4" defer></script>
 </body>
 </html>

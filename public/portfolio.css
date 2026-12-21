@@ -287,14 +287,6 @@ h2 {
   border: 1px solid var(--border);
   border-radius: 10px;
   padding: 18px 20px;
-  text-decoration: none;
-  transition: border-color 150ms ease, transform 150ms ease;
-}
-
-.project-card:hover {
-  border-color: var(--border-strong);
-  transform: translateY(-1px);
-  color: var(--ink);
 }
 
 .card-top {
@@ -303,7 +295,7 @@ h2 {
   justify-content: space-between;
   gap: 8px;
   color: var(--muted);
-  margin-bottom: 10px;
+  margin-bottom: 8px;
 }
 
 .project-card h3 {
@@ -313,23 +305,33 @@ h2 {
   font-weight: 500;
   line-height: 1.25;
   color: var(--ink);
-  transition: color 150ms ease;
-}
-
-.project-card:hover h3 {
-  color: var(--accent);
 }
 
 .project-card p {
-  margin: 0;
+  margin: 0 0 14px;
   font-size: 13.5px;
   line-height: 1.55;
   color: var(--muted);
 }
 
-.project-card:hover .arrow {
-  transform: translate(2px, -2px);
+.card-links {
+  margin-top: auto;
+  padding-top: 12px;
+  border-top: 1px solid var(--border);
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 16px;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.card-links a {
+  text-decoration: none;
   color: var(--accent);
+}
+
+.card-links a:hover {
+  text-decoration: underline;
 }
 
 /* Compact Project List */
