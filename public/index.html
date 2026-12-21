@@ -6,21 +6,20 @@
   <title>Gustavo E. S. Oliveira</title>
   <meta
     name="description"
-    content="Gustavo E. S. Oliveira — Computer Engineer (Insper) and Data Analyst II at CloudWalk, working with AI, data analysis, and software engineering."
+    content="Gustavo E. S. Oliveira — Computer Engineer (Insper) and Data Analyst II at CloudWalk, working across risk, data, full-stack products, and applied AI."
   />
-  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
     href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap"
     rel="stylesheet"
   />
-  <link rel="stylesheet" href="/portfolio.css?v=2" />
+  <link rel="stylesheet" href="/portfolio.css?v=3" />
   <script>
     (function () {
       try {
-        var saved = localStorage.getItem('gustavoeso-theme');
-        if (saved === 'dark') {
+        if (localStorage.getItem('gustavoeso-theme') === 'dark') {
           document.documentElement.setAttribute('data-theme', 'dark');
         }
       } catch (e) {}
@@ -39,24 +38,36 @@
           />
           <div>
             <h1>Gustavo E. S. Oliveira</h1>
-            <p class="subtitle">Computer Engineer &middot; Data Analyst II at CloudWalk</p>
+            <p class="subtitle" data-i18n="subtitle">Computer Engineer &middot; Data Analyst II at CloudWalk</p>
           </div>
         </div>
-        <button
-          id="theme-toggle"
-          class="theme-btn"
-          type="button"
-          aria-label="Toggle dark mode"
-          title="Switch theme"
-        >
-          <span class="theme-label">Dark</span>
-        </button>
+        <div class="controls">
+          <button
+            id="lang-toggle"
+            class="control-btn"
+            type="button"
+            aria-label="Switch language"
+            title="Switch language"
+          >
+            <span class="lang-label">PT</span>
+          </button>
+          <button
+            id="theme-toggle"
+            class="control-btn"
+            type="button"
+            aria-label="Toggle dark mode"
+            title="Switch theme"
+          >
+            <span class="theme-label">Dark</span>
+          </button>
+        </div>
       </div>
 
-      <p class="bio">
+      <p class="bio" data-i18n="bio">
         Computer Engineering graduate from <a href="https://www.insper.edu.br" target="_blank" rel="noopener noreferrer">Insper</a>,
-        currently working on data and applied AI at <a href="https://www.cloudwalk.io" target="_blank" rel="noopener noreferrer">CloudWalk</a> in São Paulo.
-        I like building practical tools, digging into data systems, and shipping side projects when I find a problem worth solving.
+        working at <a href="https://www.cloudwalk.io" target="_blank" rel="noopener noreferrer">CloudWalk</a> in São Paulo across
+        InfinitePay, JIM (US), and Pierre. My work sits at the intersection of risk modeling, full-stack product engineering,
+        internal automations, and applied AI tooling.
       </p>
 
       <nav class="links" aria-label="Social links">
@@ -65,25 +76,23 @@
         <a href="https://www.linkedin.com/in/gustavo-eliziario-stevenson-de-oliveira-3a45131b7/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
         <span class="sep">/</span>
         <a href="https://www.instagram.com/gustavoeso_/" target="_blank" rel="noopener noreferrer">Instagram</a>
-        <span class="sep">/</span>
-        <a href="mailto:gustavo.eso@outlook.com.br">Email</a>
       </nav>
     </header>
 
     <section class="section" aria-labelledby="capstone-heading">
-      <h2 id="capstone-heading">Capstone &amp; Press</h2>
+      <h2 id="capstone-heading" data-i18n="capstoneHeading">Capstone &amp; Press</h2>
       <article class="feature">
         <div class="feature-meta">
           <span>Insper &times; NTT DATA</span>
           <span class="mono">2025</span>
         </div>
-        <h3>Generative AI Agent System for Virtual Shopping</h3>
-        <p>
+        <h3 data-i18n="capstoneTitle">Generative AI Agent System for Virtual Shopping</h3>
+        <p data-i18n="capstoneBody">
           Final engineering capstone developed in partnership with NTT DATA&rsquo;s digital R&amp;D lab,
           advised by Prof. Luciano Soares. Our team designed and built a generative AI agent system
           capable of orchestrating and executing user-oriented tasks inside a virtual shopping environment.
         </p>
-        <p class="feature-note">
+        <p class="feature-note" data-i18n="capstoneNote">
           Featured in <strong>Insper&rsquo;s 2025 Yearly Report</strong> (<em>Relatório Anual 2025</em>, p. 147) and covered by Insper Engineering press.
         </p>
         <div class="feature-links">
@@ -91,66 +100,89 @@
             href="https://www.insper.edu.br/pt/conteudos/engenharia/alunos-de-engenharia-de-computacao-desenvolvem-agente-de-ia-generativa"
             target="_blank"
             rel="noopener noreferrer"
+            data-i18n="linkArticlePt"
           >Insper Article (PT) &nearr;</a>
           <a
             href="https://www.insper.edu.br/en/conteudos/economia-e-financas/alunos-de-engenharia-de-computacao-desenvolvem-agente-de-ia-generativa"
             target="_blank"
             rel="noopener noreferrer"
+            data-i18n="linkArticleEn"
           >Article (EN) &nearr;</a>
           <a
             href="https://www.insper.edu.br/pt/quem-somos/relatorio-anual"
             target="_blank"
             rel="noopener noreferrer"
+            data-i18n="linkReport"
           >2025 Yearly Report &nearr;</a>
           <a
             href="https://github.com/gustavoeso/PFE-NTT"
             target="_blank"
             rel="noopener noreferrer"
+            data-i18n="linkAgentCode"
           >Code (Agent) &nearr;</a>
           <a
             href="https://github.com/gustavoeso/NTT_Shopping_PFE"
             target="_blank"
             rel="noopener noreferrer"
+            data-i18n="linkVirtualEnv"
           >Virtual Env &nearr;</a>
         </div>
       </article>
     </section>
 
     <section class="section" aria-labelledby="experience-heading">
-      <h2 id="experience-heading">Experience</h2>
+      <h2 id="experience-heading" data-i18n="experienceHeading">Experience</h2>
       <ul class="timeline">
         <li>
-          <span class="time mono">2026 &ndash; Present</span>
+          <span class="time mono" data-i18n="exp1Time">2026 &ndash; Present</span>
           <div class="entry">
             <h3>Data Analyst II &middot; CloudWalk, Inc.</h3>
-            <p>Applied AI and data analysis across products and operations in São Paulo.</p>
+            <p data-i18n="exp1Body">
+              Working across CloudWalk&rsquo;s product suite &mdash; InfinitePay, JIM (US), and Pierre &mdash; on risk and fraud models,
+              churn analysis, full-stack features for the CDB platform, and internal automations powered by AI-assisted workflows.
+            </p>
           </div>
         </li>
         <li>
           <span class="time mono">2025 &ndash; 2026</span>
           <div class="entry">
             <h3>Data Analyst &middot; CloudWalk, Inc.</h3>
-            <p>SQL analytics, data modeling, and AI-assisted analytical workflows.</p>
+            <p data-i18n="exp2Body">
+              Built SQL analytics, risk and churn investigations, data models, and internal operational automations across InfinitePay products.
+            </p>
           </div>
         </li>
       </ul>
     </section>
 
     <section class="section" aria-labelledby="projects-heading">
-      <h2 id="projects-heading">Selected Projects</h2>
+      <h2 id="projects-heading" data-i18n="projectsHeading">Selected Projects</h2>
+
+      <div class="featured-grid">
+        <a href="https://viajantes.gustavoeso.com.br" target="_blank" rel="noopener noreferrer" class="project-card">
+          <div class="card-top">
+            <span class="mono">TypeScript &middot; Full-Stack</span>
+            <span class="arrow">&nearr;</span>
+          </div>
+          <h3>Viajantes</h3>
+          <p data-i18n="projViajantes">
+            Collaborative multi-destination travel planner with day-by-day itineraries, flights, hotels, expense splitting, and permission layers.
+          </p>
+        </a>
+
+        <a href="https://addons.mozilla.org/en-US/firefox/addon/privacyguardiangustavoeso/" target="_blank" rel="noopener noreferrer" class="project-card">
+          <div class="card-top">
+            <span class="mono">JavaScript &middot; Firefox Add-on</span>
+            <span class="arrow">&nearr;</span>
+          </div>
+          <h3>PrivacyGuardian</h3>
+          <p data-i18n="projPrivacy">
+            Published browser extension that inspects third-party connections, cookies, local storage, and fingerprinting attempts in real time.
+          </p>
+        </a>
+      </div>
+
       <ul class="project-list">
-        <li>
-          <a href="https://viajantes.gustavoeso.com.br" target="_blank" rel="noopener noreferrer" class="project-row">
-            <div class="project-main">
-              <div class="project-title">
-                <span>Viajantes</span>
-                <span class="arrow">&nearr;</span>
-              </div>
-              <p>Collaborative multi-destination travel planner with day-by-day itineraries, flights, hotels, expense splitting, and permission layers.</p>
-            </div>
-            <span class="tag mono">TypeScript</span>
-          </a>
-        </li>
         <li>
           <a href="https://github.com/gustavoeso/PhishingURL-predictive-model" target="_blank" rel="noopener noreferrer" class="project-row">
             <div class="project-main">
@@ -158,7 +190,7 @@
                 <span>Phishing URL Predictive Model</span>
                 <span class="arrow">&nearr;</span>
               </div>
-              <p>Machine learning pipeline trained on Databricks clusters to identify potentially malicious phishing URLs and emails.</p>
+              <p data-i18n="projPhishing">Machine learning pipeline trained on Databricks clusters to identify potentially malicious phishing URLs and emails.</p>
             </div>
             <span class="tag mono">Python / ML</span>
           </a>
@@ -170,21 +202,9 @@
                 <span>ProductivityLang</span>
                 <span class="arrow">&nearr;</span>
               </div>
-              <p>Custom domain-specific programming language written in C for defining, organizing, and managing tasks and deadlines.</p>
+              <p data-i18n="projLang">Custom domain-specific programming language written in C for defining, organizing, and managing tasks and deadlines.</p>
             </div>
             <span class="tag mono">C</span>
-          </a>
-        </li>
-        <li>
-          <a href="https://addons.mozilla.org/en-US/firefox/addon/privacyguardiangustavoeso/" target="_blank" rel="noopener noreferrer" class="project-row">
-            <div class="project-main">
-              <div class="project-title">
-                <span>PrivacyGuardian (Firefox Add-on)</span>
-                <span class="arrow">&nearr;</span>
-              </div>
-              <p>Published browser extension that inspects third-party connections, cookies, local storage, and fingerprinting attempts in real time.</p>
-            </div>
-            <span class="tag mono">JavaScript</span>
           </a>
         </li>
         <li>
@@ -194,7 +214,7 @@
                 <span>AWS Cloud Architecture</span>
                 <span class="arrow">&nearr;</span>
               </div>
-              <p>Three-server VPC network connected to DynamoDB and S3, provisioned end-to-end with CloudFormation.</p>
+              <p data-i18n="projCloud">Three-server VPC network connected to DynamoDB and S3, provisioned end-to-end with CloudFormation.</p>
             </div>
             <span class="tag mono">AWS / Python</span>
           </a>
@@ -206,7 +226,7 @@
                 <span>Fake Job Posting Prediction</span>
                 <span class="arrow">&nearr;</span>
               </div>
-              <p>Supervised classification model built to detect fraudulent job postings from textual and structural features.</p>
+              <p data-i18n="projFakeJob">Supervised classification model built to detect fraudulent job postings from textual and structural features.</p>
             </div>
             <span class="tag mono">Data Science</span>
           </a>
@@ -214,32 +234,58 @@
       </ul>
     </section>
 
+    <section class="section" aria-labelledby="stack-heading">
+      <h2 id="stack-heading" data-i18n="stackHeading">Focus &amp; Tooling</h2>
+      <dl class="stack-grid">
+        <div class="stack-row">
+          <dt class="mono" data-i18n="stackDataLabel">Data &amp; Risk</dt>
+          <dd data-i18n="stackDataVal">Python, SQL, Databricks, Fraud &amp; Churn Modeling</dd>
+        </div>
+        <div class="stack-row">
+          <dt class="mono" data-i18n="stackEngLabel">Engineering</dt>
+          <dd data-i18n="stackEngVal">TypeScript, C, Full-Stack Web, AWS, Google Cloud</dd>
+        </div>
+        <div class="stack-row">
+          <dt class="mono" data-i18n="stackAiLabel">AI Tooling</dt>
+          <dd data-i18n="stackAiVal">Antigravity, Claude Code, Codex, Pi, bb, Agentic Workflows</dd>
+        </div>
+      </dl>
+    </section>
+
+    <section class="section" aria-labelledby="now-heading">
+      <h2 id="now-heading" data-i18n="nowHeading">Now</h2>
+      <p class="now-note" data-i18n="nowBody">
+        Spending a lot of time pushing agentic coding workflows with Antigravity (after working extensively with Claude Code, Codex, Pi, and bb),
+        managing personal projects and day-to-day workflows with Grokbot, and iterating on Viajantes on the side.
+      </p>
+    </section>
+
     <section class="section" aria-labelledby="education-heading">
-      <h2 id="education-heading">Education</h2>
+      <h2 id="education-heading" data-i18n="educationHeading">Education</h2>
       <ul class="timeline">
         <li>
           <span class="time mono">2020 &ndash; 2026</span>
           <div class="entry">
-            <h3>Insper &middot; B.Sc. in Computer Engineering</h3>
-            <p>São Paulo, Brazil. Former member of Insper Dynamics.</p>
+            <h3 data-i18n="eduInsperTitle">Insper &middot; B.Sc. in Computer Engineering</h3>
+            <p data-i18n="eduInsperDesc">São Paulo, Brazil. Former member of Insper Dynamics.</p>
           </div>
         </li>
         <li>
           <span class="time mono">2005 &ndash; 2020</span>
           <div class="entry">
             <h3>St. Paul&rsquo;s School</h3>
-            <p>São Paulo, Brazil.</p>
+            <p data-i18n="eduStPaulsDesc">São Paulo, Brazil.</p>
           </div>
         </li>
       </ul>
     </section>
 
     <footer class="footer">
-      <span>São Paulo, Brazil</span>
+      <span data-i18n="location">São Paulo, Brazil</span>
       <span class="mono">&copy; 2026 Gustavo E. S. Oliveira</span>
     </footer>
   </main>
 
-  <script src="/portfolio.js?v=2" defer></script>
+  <script src="/portfolio.js?v=3" defer></script>
 </body>
 </html>

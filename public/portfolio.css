@@ -4,6 +4,7 @@
   --ink: #191918;
   --muted: #66635c;
   --border: rgba(25, 25, 24, 0.11);
+  --border-strong: rgba(25, 25, 24, 0.24);
   --accent: #a34a28;
   --hover-bg: rgba(25, 25, 24, 0.035);
 }
@@ -14,6 +15,7 @@
   --ink: #eeece6;
   --muted: #9b978e;
   --border: rgba(238, 236, 230, 0.11);
+  --border-strong: rgba(238, 236, 230, 0.24);
   --accent: #d97757;
   --hover-bg: rgba(238, 236, 230, 0.045);
 }
@@ -107,21 +109,28 @@ h1 {
   color: var(--muted);
 }
 
-.theme-btn {
+.controls {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-shrink: 0;
+}
+
+.control-btn {
   appearance: none;
   background: transparent;
   border: 1px solid var(--border);
   color: var(--muted);
   font-family: 'IBM Plex Mono', ui-monospace, monospace;
   font-size: 11px;
-  padding: 5px 10px;
+  padding: 5px 9px;
   border-radius: 6px;
   cursor: pointer;
   flex-shrink: 0;
   transition: border-color 150ms ease, color 150ms ease;
 }
 
-.theme-btn:hover {
+.control-btn:hover {
   border-color: var(--ink);
   color: var(--ink);
 }
@@ -235,7 +244,7 @@ h2 {
   padding: 0;
   display: flex;
   flex-direction: column;
-  gap: 22px;
+  gap: 24px;
 }
 
 .timeline li {
@@ -258,12 +267,72 @@ h2 {
 }
 
 .entry p {
-  margin: 4px 0 0;
+  margin: 5px 0 0;
   font-size: 14px;
   color: var(--muted);
 }
 
-/* Projects */
+/* Featured Project Cards */
+.featured-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  margin-bottom: 18px;
+}
+
+.project-card {
+  display: flex;
+  flex-direction: column;
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 18px 20px;
+  text-decoration: none;
+  transition: border-color 150ms ease, transform 150ms ease;
+}
+
+.project-card:hover {
+  border-color: var(--border-strong);
+  transform: translateY(-1px);
+  color: var(--ink);
+}
+
+.card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  color: var(--muted);
+  margin-bottom: 10px;
+}
+
+.project-card h3 {
+  margin: 0 0 6px;
+  font-family: 'Newsreader', Georgia, serif;
+  font-size: 20px;
+  font-weight: 500;
+  line-height: 1.25;
+  color: var(--ink);
+  transition: color 150ms ease;
+}
+
+.project-card:hover h3 {
+  color: var(--accent);
+}
+
+.project-card p {
+  margin: 0;
+  font-size: 13.5px;
+  line-height: 1.55;
+  color: var(--muted);
+}
+
+.project-card:hover .arrow {
+  transform: translate(2px, -2px);
+  color: var(--accent);
+}
+
+/* Compact Project List */
 .project-list {
   list-style: none;
   margin: 0;
@@ -331,6 +400,41 @@ h2 {
   flex-shrink: 0;
 }
 
+/* Focus & Tooling */
+.stack-grid {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.stack-row {
+  display: grid;
+  grid-template-columns: 128px 1fr;
+  gap: 16px;
+  align-items: baseline;
+}
+
+.stack-row dt {
+  color: var(--muted);
+}
+
+.stack-row dd {
+  margin: 0;
+  font-size: 14.5px;
+  color: var(--ink);
+}
+
+/* Now */
+.now-note {
+  margin: 0;
+  padding-left: 16px;
+  border-left: 2px solid var(--border-strong);
+  font-size: 14.5px;
+  color: var(--muted);
+  line-height: 1.65;
+}
+
 /* Footer */
 .footer {
   padding-top: 32px;
@@ -355,7 +459,12 @@ h2 {
     font-size: 24px;
   }
 
-  .timeline li {
+  .featured-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .timeline li,
+  .stack-row {
     grid-template-columns: 1fr;
     gap: 4px;
   }
