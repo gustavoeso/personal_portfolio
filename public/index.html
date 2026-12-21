@@ -1,130 +1,245 @@
 <!DOCTYPE html>
-<html lang="pt-BR">
+<html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <script src="https://unpkg.com/@phosphor-icons/web"></script>
-    <script src="script.js" defer></script>
-
-    <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet" href="preflight.css">
-    <link href="https://api.fontshare.com/v2/css?f[]=hind@400&f[]=teko@600&display=swap" rel="stylesheet">
-    <title>Gustavo E. S. Oliveira</title>
-
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gustavo E. S. Oliveira</title>
+  <meta
+    name="description"
+    content="Gustavo E. S. Oliveira — Computer Engineer (Insper) and Data Analyst II at CloudWalk, working with AI, data analysis, and software engineering."
+  />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="style.css" />
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('gustavoeso-theme');
+        if (saved === 'dark') {
+          document.documentElement.setAttribute('data-theme', 'dark');
+        }
+      } catch (e) {}
+    })();
+  </script>
 </head>
 <body>
-    <section class = "user">
-
-        <img src="https://res.cloudinary.com/ddsqqpyvs/image/upload/v1690510526/IMG_20211225_205319_166_crn5kg.jpg">
-
-        <h1>
-            <span is="self-typing">Gustavo E. S. Oliveira</span>
-        </h1>
-
-        <ul class="user__social">
-            <li>
-                <a href="https://github.com/gustavoeso" target="_blank" rel="noopener noreferer">
-                    <i class="ph ph-github-logo"></i>
-                </a>
-            </li>
-            <li>
-                <a href="https://www.linkedin.com/in/gustavo-eliziario-stevenson-de-oliveira-3a45131b7/" target="_blank" rel="noopener noreferer">
-                    <i class="ph ph-linkedin-logo"></i>
-                </a>
-            </li>
-            <li>
-                <a href="https://www.instagram.com/gustavoeso_/" target="_blank" rel="noopener noreferer">
-                    <i class="ph ph-instagram-logo"></i>
-                </a>
-            </li>
-        </ul>
-
-        <div class="arrow">
-            <i class="ph ph-arrow-down"></i>
+  <main class="page">
+    <header class="intro">
+      <div class="intro-top">
+        <div class="identity">
+          <img
+            src="https://res.cloudinary.com/ddsqqpyvs/image/upload/v1690510526/IMG_20211225_205319_166_crn5kg.jpg"
+            alt="Gustavo E. S. Oliveira"
+            class="avatar"
+          />
+          <div>
+            <h1>Gustavo E. S. Oliveira</h1>
+            <p class="subtitle">Computer Engineer &middot; Data Analyst II at CloudWalk</p>
+          </div>
         </div>
+        <button
+          id="theme-toggle"
+          class="theme-btn"
+          type="button"
+          aria-label="Toggle dark mode"
+          title="Switch theme"
+        >
+          <span class="theme-label">Dark</span>
+        </button>
+      </div>
 
-    </section>
+      <p class="bio">
+        Computer Engineering graduate from <a href="https://www.insper.edu.br" target="_blank" rel="noopener noreferrer">Insper</a>,
+        currently working on data and applied AI at <a href="https://www.cloudwalk.io" target="_blank" rel="noopener noreferrer">CloudWalk</a> in São Paulo.
+        I like building practical tools, digging into data systems, and shipping side projects when I find a problem worth solving.
+      </p>
 
-    <section class="personal">
-        <div class="personal__container">
+      <nav class="links" aria-label="Social links">
+        <a href="https://github.com/gustavoeso" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <span class="sep">/</span>
+        <a href="https://www.linkedin.com/in/gustavo-eliziario-stevenson-de-oliveira-3a45131b7/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <span class="sep">/</span>
+        <a href="https://www.instagram.com/gustavoeso_/" target="_blank" rel="noopener noreferrer">Instagram</a>
+        <span class="sep">/</span>
+        <a href="mailto:gustavo.eso@outlook.com.br">Email</a>
+      </nav>
+    </header>
 
-            <h2>
-                <span is="self-typing">About me</span>
-            </h2>
-            <p>
-                <span is="self-typing">Computer Engineering student at Insper, currently at Insper Dynamics student organization working on the ChatBot project. I already had experience with programming in high school and it made me want to pursue a career in the computer world.</span>
-            </p>
+    <section class="section" aria-labelledby="capstone-heading">
+      <h2 id="capstone-heading">Capstone &amp; Press</h2>
+      <article class="feature">
+        <div class="feature-meta">
+          <span>Insper &times; NTT DATA</span>
+          <span class="mono">2025</span>
         </div>
-
-        <div class="arrow">
-            <i class="ph ph-arrow-down"></i>
-        </div>
-
-    </section>
-
-    <section class="repositories">
-        <h2>
-            <span is="self-typing">Repositories</span> 
-        </h2>
-        <ul>
-            <li>
-                <a href="https://github.com/gustavoeso/personal_portfolio" target="_blank" rel="noopener noreferer">
-                    <i class="ph ph-book-bookmark"></i><span is="self-typing">Personal Portfolio</span>
-                </a>
-                <p>
-                    <span is="self-typing">This is the code for the site of my personal portfolio, where I show my projects and skills.</span>
-                </p>
-            </li>
-            <li>
-                <a href="https://github.com/gustavoeso/Fake-JobPosting-Prediction" target="_blank" rel="noopener noreferer">
-                    <i class="ph ph-book-bookmark"></i><span is="self-typing">Fake job posting prediction</span>
-                </a>
-                <p>
-                    <span is="self-typing">This is the code for a project where we used machine learning to predict if a job posting is fake or not. This was a group project for our data science classes.</span>
-                </p>
-            </li>
-            <li>
-                <a href="https://github.com/gustavoeso/detetive" target="_blank" rel="noopener noreferer">
-                    <i class="ph ph-book-bookmark"></i><span is="self-typing">Detective game</span>
-                </a>
-                <p>
-                    <span is="self-typing">This was a game developed in our first class of programming where we recreated a detective style game.</span>
-                </p>
-            </li>
-            <li>
-                <a href="https://github.com/gustavoeso/projeto_cloud" target="_blank" rel="noopener noreferer">
-                    <i class="ph ph-book-bookmark"></i><span is="self-typing">AWS Cloud Project</span>
-                </a>
-                <p>
-                    <span is="self-typing">This was a cloud project to create a network with 3 servers connected to a DynamoDB using cloudformation. More information on the documentation inside the README inside the project.</span>
-                </p>
-            </li>
-            <li>
-                <a href="https://github.com/gustavoeso/Roteiro3_techacker" target="_blank" rel="noopener noreferer">
-                    <i class="ph ph-book-bookmark"></i><span is="self-typing">PrivacyGuardian firefox Extension</span>
-                </a>
-                <p>
-                    <span is="self-typing">This is a Firefox browser extension developed as part of a college project at INSPER for the TecHacker course. The extension helps users protect their online privacy by detecting and displaying third-party connections, cookies, local storage usage, fingerprints, and hijacking attempts on websites. You can download the extension in the link below.</span>
-                    <p><a href="https://addons.mozilla.org/en-US/firefox/addon/privacyguardiangustavoeso/" target="_blank" rel="noopener noreferrer">Link to download the extension</a></p>
-                </p>
-            </li>
-            <li>
-                <a href="https://viajantes.gustavoeso.com.br" target="_blank" rel="noopener noreferrer">
-                    <i class="ph ph-airplane-tilt"></i><span is="self-typing">Viajantes — Travel Manager</span>
-                </a>
-                <p>
-                    <span is="self-typing">Personal and collaborative multi-destination travel planner with day-by-day itineraries, flights, tours, stays, expense splitting, and role-based permissions.</span>
-                </p>
-            </li>
-        </ul>
-
-    </section>
-
-    <footer>
+        <h3>Generative AI Agent System for Virtual Shopping</h3>
         <p>
-            &copy; 2026 Gustavo Oliveira. All rights reserved.
+          Final engineering capstone developed in partnership with NTT DATA&rsquo;s digital R&amp;D lab,
+          advised by Prof. Luciano Soares. Our team designed and built a generative AI agent system
+          capable of orchestrating and executing user-oriented tasks inside a virtual shopping environment.
         </p>
-    </footer>
+        <p class="feature-note">
+          Featured in <strong>Insper&rsquo;s 2025 Yearly Report</strong> (<em>Relatório Anual 2025</em>, p. 147) and covered by Insper Engineering press.
+        </p>
+        <div class="feature-links">
+          <a
+            href="https://www.insper.edu.br/pt/conteudos/engenharia/alunos-de-engenharia-de-computacao-desenvolvem-agente-de-ia-generativa"
+            target="_blank"
+            rel="noopener noreferrer"
+          >Insper Article (PT) &nearr;</a>
+          <a
+            href="https://www.insper.edu.br/en/conteudos/economia-e-financas/alunos-de-engenharia-de-computacao-desenvolvem-agente-de-ia-generativa"
+            target="_blank"
+            rel="noopener noreferrer"
+          >Article (EN) &nearr;</a>
+          <a
+            href="https://www.insper.edu.br/pt/quem-somos/relatorio-anual"
+            target="_blank"
+            rel="noopener noreferrer"
+          >2025 Yearly Report &nearr;</a>
+          <a
+            href="https://github.com/gustavoeso/PFE-NTT"
+            target="_blank"
+            rel="noopener noreferrer"
+          >Code (Agent) &nearr;</a>
+          <a
+            href="https://github.com/gustavoeso/NTT_Shopping_PFE"
+            target="_blank"
+            rel="noopener noreferrer"
+          >Virtual Env &nearr;</a>
+        </div>
+      </article>
+    </section>
 
+    <section class="section" aria-labelledby="experience-heading">
+      <h2 id="experience-heading">Experience</h2>
+      <ul class="timeline">
+        <li>
+          <span class="time mono">2026 &ndash; Present</span>
+          <div class="entry">
+            <h3>Data Analyst II &middot; CloudWalk, Inc.</h3>
+            <p>Applied AI and data analysis across products and operations in São Paulo.</p>
+          </div>
+        </li>
+        <li>
+          <span class="time mono">2025 &ndash; 2026</span>
+          <div class="entry">
+            <h3>Data Analyst &middot; CloudWalk, Inc.</h3>
+            <p>SQL analytics, data modeling, and AI-assisted analytical workflows.</p>
+          </div>
+        </li>
+      </ul>
+    </section>
+
+    <section class="section" aria-labelledby="projects-heading">
+      <h2 id="projects-heading">Selected Projects</h2>
+      <ul class="project-list">
+        <li>
+          <a href="https://viajantes.gustavoeso.com.br" target="_blank" rel="noopener noreferrer" class="project-row">
+            <div class="project-main">
+              <div class="project-title">
+                <span>Viajantes</span>
+                <span class="arrow">&nearr;</span>
+              </div>
+              <p>Collaborative multi-destination travel planner with day-by-day itineraries, flights, hotels, expense splitting, and permission layers.</p>
+            </div>
+            <span class="tag mono">TypeScript</span>
+          </a>
+        </li>
+        <li>
+          <a href="https://github.com/gustavoeso/PhishingURL-predictive-model" target="_blank" rel="noopener noreferrer" class="project-row">
+            <div class="project-main">
+              <div class="project-title">
+                <span>Phishing URL Predictive Model</span>
+                <span class="arrow">&nearr;</span>
+              </div>
+              <p>Machine learning pipeline trained on Databricks clusters to identify potentially malicious phishing URLs and emails.</p>
+            </div>
+            <span class="tag mono">Python / ML</span>
+          </a>
+        </li>
+        <li>
+          <a href="https://github.com/gustavoeso/linguagem-programacao" target="_blank" rel="noopener noreferrer" class="project-row">
+            <div class="project-main">
+              <div class="project-title">
+                <span>ProductivityLang</span>
+                <span class="arrow">&nearr;</span>
+              </div>
+              <p>Custom domain-specific programming language written in C for defining, organizing, and managing tasks and deadlines.</p>
+            </div>
+            <span class="tag mono">C</span>
+          </a>
+        </li>
+        <li>
+          <a href="https://addons.mozilla.org/en-US/firefox/addon/privacyguardiangustavoeso/" target="_blank" rel="noopener noreferrer" class="project-row">
+            <div class="project-main">
+              <div class="project-title">
+                <span>PrivacyGuardian (Firefox Add-on)</span>
+                <span class="arrow">&nearr;</span>
+              </div>
+              <p>Published browser extension that inspects third-party connections, cookies, local storage, and fingerprinting attempts in real time.</p>
+            </div>
+            <span class="tag mono">JavaScript</span>
+          </a>
+        </li>
+        <li>
+          <a href="https://github.com/gustavoeso/projeto_cloud" target="_blank" rel="noopener noreferrer" class="project-row">
+            <div class="project-main">
+              <div class="project-title">
+                <span>AWS Cloud Architecture</span>
+                <span class="arrow">&nearr;</span>
+              </div>
+              <p>Three-server VPC network connected to DynamoDB and S3, provisioned end-to-end with CloudFormation.</p>
+            </div>
+            <span class="tag mono">AWS / Python</span>
+          </a>
+        </li>
+        <li>
+          <a href="https://github.com/gustavoeso/Fake-JobPosting-Prediction" target="_blank" rel="noopener noreferrer" class="project-row">
+            <div class="project-main">
+              <div class="project-title">
+                <span>Fake Job Posting Prediction</span>
+                <span class="arrow">&nearr;</span>
+              </div>
+              <p>Supervised classification model built to detect fraudulent job postings from textual and structural features.</p>
+            </div>
+            <span class="tag mono">Data Science</span>
+          </a>
+        </li>
+      </ul>
+    </section>
+
+    <section class="section" aria-labelledby="education-heading">
+      <h2 id="education-heading">Education</h2>
+      <ul class="timeline">
+        <li>
+          <span class="time mono">2020 &ndash; 2026</span>
+          <div class="entry">
+            <h3>Insper &middot; B.Sc. in Computer Engineering</h3>
+            <p>São Paulo, Brazil. Former member of Insper Dynamics.</p>
+          </div>
+        </li>
+        <li>
+          <span class="time mono">2005 &ndash; 2020</span>
+          <div class="entry">
+            <h3>St. Paul&rsquo;s School</h3>
+            <p>São Paulo, Brazil.</p>
+          </div>
+        </li>
+      </ul>
+    </section>
+
+    <footer class="footer">
+      <span>São Paulo, Brazil</span>
+      <span class="mono">&copy; 2026 Gustavo E. S. Oliveira</span>
+    </footer>
+  </main>
+
+  <script src="script.js" defer></script>
 </body>
 </html>
